@@ -1,0 +1,14 @@
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\bin\Debug\net9.0\CSharpAssignment.exe
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\bin\Debug\net9.0\CSharpAssignment.deps.json
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\bin\Debug\net9.0\CSharpAssignment.runtimeconfig.json
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\bin\Debug\net9.0\CSharpAssignment.dll
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\bin\Debug\net9.0\CSharpAssignment.pdb
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\obj\Debug\net9.0\CSharpAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\obj\Debug\net9.0\CSharpAssignment.AssemblyInfoInputs.cache
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\obj\Debug\net9.0\CSharpAssignment.AssemblyInfo.cs
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\obj\Debug\net9.0\CSharpAssignment.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\obj\Debug\net9.0\CSharpAssignment.dll
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\obj\Debug\net9.0\refint\CSharpAssignment.dll
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\obj\Debug\net9.0\CSharpAssignment.pdb
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\obj\Debug\net9.0\CSharpAssignment.genruntimeconfig.cache
+C:\Users\asus\source\repos\CSharpAssignment\CSharpAssignment\obj\Debug\net9.0\ref\CSharpAssignment.dll
